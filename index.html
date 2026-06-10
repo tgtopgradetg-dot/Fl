@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="template.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500&family=Exo+2:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Metal+Mania&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<title>fling</title>
+  <style>
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0; 
+}
+    html {
+        scroll-behavior: smooth;
+    }
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+}
+:root {
+    --first-color:rgb(253, 38, 38) ;
+}
+/*
+.all {
+    background:
+        radial-gradient(circle at 20% 30%, rgba(255,80,0,.15), transparent 20%),
+        radial-gradient(circle at 80% 70%, rgba(255,0,0,.1), transparent 25%),
+        radial-gradient(circle at 50% 50%, rgba(255,120,0,.08), transparent 40%),
+        #000;
+}
+        */
+
+.hero {
+   
+    background-image: url(https://travisdanielbow.weebly.com/uploads/3/8/3/9/38395353/dragon-10-version-2-by-seigneurnazgul-dako3e0-fullview_orig.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+background-image: linear-gradient(rgba(0, 0, 0, 0.7) , rgba(0, 0, 0, 0.7)) , url(https://travisdanielbow.weebly.com/uploads/3/8/3/9/38395353/dragon-10-version-2-by-seigneurnazgul-dako3e0-fullview_orig.jpg);
+}
+/* START HEADER*/
+header {
+    padding: 5px;
+    padding-bottom: 2px; 
+    padding-top: 2px;
+    background-color: rgb(0,0,0,0.6);
+    backdrop-filter: blur(12px);
+    border-bottom: 2px solid #111;
+}
+header .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .container nav ul {
+display: flex;
+gap: 70px;
+}
+header .container nav li {
+    list-style: none;
+}
+/*header .container nav a {
+text-decoration: none;
+color: var(--first-color);
+font-size: 18px;
+border-bottom: 1px solid var(--first-color) transparent !important;
+transition: 0.5s ease;
+}
+header .container nav a:hover {
+    border-bottom: 1px solid var(--first-color) !important;
+}
+    */
+    header .container nav a {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 19px;
+    padding-bottom: 5px; /* مساحة للخط */
+     font-family: "Metal Mania", system-ui;
+     letter-spacing: 3px;
+}
+header .container nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #ffffff;
+    transition: 0.4s ease;
+}
+header .container nav a:hover::after {
+    width: 100%;
+}
+.logo {
+    width: 150px;
+     
+     margin-bottom: 10px;
+}
+/*END HEADER*/
+/*START HERO*/
+.hero{
+    height: 93vh;
+    display: flex;
+    background-color: blak;
+    background-size: cover;
+}
+.hero .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+.hero .container h1 {
+    color: azure ;
+    font-size: 65px;
+    margin-bottom: 30px;
+     font-family: "Metal Mania", system-ui;
+    letter-spacing: 10px;
+}
+.hero .container p {
+    font-size: 25px;
+    margin-bottom: 60px;
+     font-family: "Metal Mania", system-ui;
+    letter-spacing: 2px;
+    color: azure;
+}
+.hero .container button {
+    padding: 24px 32px;
+
+    border: none;
+    border-radius: 14px;
+
+    font-size: 21px;
+    font-weight: 700;
+
+    cursor: pointer;
+width: 230px;
+    transition: .3s ease;
+    background-color: azure;
+     font-family: "Metal Mania", system-ui;
+}
+.hero .container button a {
+    text-decoration: none;
+    color: #111;
+    letter-spacing: 2px;
+}
+/*
+@media screen (max-width : 767px){
+    .hero {
+        height : 100vh;
+        
+    }
+    header a {
+        display: none;
+    }
+}
+    */
+/*END HERO*/
+/*START PRODUCTS*/
+.products {
+    height: 200vh;
+    padding-top: 15px;
+    background-color: rgb(0,0,0,0.6);
+    border-bottom: 1px solid black;
+}
+.products .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.products .container h1 {
+    margin: 20px;
+align-items: center;
+font-family: 'Orbitron', sans-serif;
+color: #ffffff;
+text-align: center;
+}
+.products .container P {
+    align-items: center;
+    font-family: 'Orbitron', sans-serif;
+    color: #ffffff;
+    text-align: center;
+}
+.container .pro-box {
+    width: 1000px;
+    height: 1000px;
+    background-color: #ffffff;
+    border-radius: 10%;
+    margin: 40px;
+    position: relative;
+}
+.pro-one {
+    position: absolute;
+    background-color: rgb(0,0,0,0.6);
+    border-radius: 5%;
+    height: 38%;
+    width: 35%;
+    left: 10%;
+    top: 5%;
+    text-align :center;
+}
+.pro-one img {
+    height: 220px;
+    width: 250px;
+    margin :20px;
+    border-radius: 5%;
+}
+.pro-one h3 {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    margin: 5px;
+}
+.pro-one button{
+    background: linear-gradient(
+        135deg,
+        #0e0d0d,
+        #f9fbfb
+    );
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'orbitron', sans-serif;
+    margin-top: 10px;
+}
+
+.pro-one button:hover{
+    transform: scale(1.05);
+}
+
+.pro-two {
+    position: absolute;
+    background-color: rgb(0,0,0,0.6);
+    border-radius: 5%;
+    height: 38%;
+    width: 35%;
+    left: 58%;
+    top: 5%;
+    text-align :center;
+}
+.pro-two img {
+    height: 220px;
+    width: 250px;
+    margin :20px;
+    border-radius: 5%;
+}
+.pro-two h3 {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    margin: 5px;
+}
+.pro-two button{
+    background: linear-gradient(
+        135deg,
+        #0e0d0d,
+        #f9fbfb
+    );
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'orbitron', sans-serif;
+    margin-top: 10px;
+}
+
+.pro-two button:hover{
+    transform: scale(1.05);
+}
+.pro-three {
+    position: absolute;
+    background-color: rgb(0,0,0,0.6);
+    border-radius: 5%;
+    height: 38%;
+    width: 35%;
+    left: 10%;
+    top: 50%;
+    text-align :center;
+}
+.pro-three img {
+    height: 220px;
+    width: 250px;
+    margin :20px;
+    border-radius: 5%;
+}
+.pro-three h3 {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    margin: 5px;
+}
+.pro-three button{
+    background: linear-gradient(
+        135deg,
+        #0e0d0d,
+        #f9fbfb
+    );
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'orbitron', sans-serif;
+    margin-top: 10px;
+}
+
+.pro-three button:hover{
+    transform: scale(1.05);
+} 
+.pro-four {
+    position: absolute;
+    background-color: rgb(0,0,0,0.6);
+    border-radius: 5%;
+    height: 38%;
+    width: 35%;
+    left: 58%;
+    top: 50%;
+    text-align :center;
+}
+.pro-four img {
+    height: 220px;
+    width: 250px;
+    margin :20px;
+    border-radius: 5%;
+}
+.pro-four h3 {
+    color: #ffffff;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 25px;
+    margin: 5px;
+}
+.pro-four button{
+    background: linear-gradient(
+        135deg,
+        #0e0d0d,
+        #f9fbfb
+    );
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'orbitron', sans-serif;
+    margin-top: 10px;
+}
+
+.pro-four button:hover{
+    transform: scale(1.05);
+}
+/*END PRODUCTS*/
+/*START ABOUT*/
+.about {
+    height: 120vh;
+    position: relative; 
+    padding: 10px;
+     background-color: #ffffff;
+}
+.about .container {
+    display: flex;
+}
+.about .about-heading {
+    margin: 30px auto;
+    padding-top: 20px;
+    justify-content: center;
+     color: #8e7a0c;
+     font-size: 25px;
+    font-family: 'Orbitron', sans-serif;
+}
+.about-heading .pr {
+    font-size: 20px;
+}
+/*
+.about-heading i::before {
+    font-family: "Font Awesome 6Free";
+font-weight: 900;
+content: "f38d";
+font-size: 24px;
+}
+*/
+.about .container .text {
+    position: absolute;
+    padding: 10px;
+    padding-left: 20px;
+    top: 30%;
+    left: 2%;
+    display:flex;
+    align-items:center;
+    gap:40px;
+    line-height:2.1;
+    max-width: 50%;
+    background: none;
+    border: 1px solid gray;
+    border-radius: 10%;
+    height: 50%;
+     color: #8e7a0c;
+     font-size: 18px;
+     font-family: "Fira Code", monospace;
+}
+.about .text span {
+  color: rgb(0,0,0,0.6);
+}
+.about .container img {
+    position: absolute;
+    right: 0;
+    top :30%;
+    height : 50%;
+    max-width: 50%;
+    border-radius:7%
+}
+/*END ABOUT*/
+/*START FOOTER*/
+footer {
+    height: 50vh;
+    position: relative;
+    background-color: rgb(0,0,0,0.6);;
+   text-align: center;
+}
+footer h1 {
+position: absolute;
+top: 12%;
+left: 46%;
+font-family: "Metal Mania", system-ui;
+color: #ffffff;
+font-size: 35px;
+letter-spacing: 4px;
+}
+footer p {
+position: absolute;
+top: 43%;
+left: 41%;
+color: #ffffff;
+font-size: 20px;
+ font-family: "Fira Code", monospace;
+ letter-spacing: 10px;
+}
+.socail{
+    position: absolute;
+    top: 59%;
+    left: 42%;
+    display: flex;
+    gap: 20px;
+}
+.icon-circle{
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:#222;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.icon-circle i{
+    color:white;
+    font-size:24px;
+}
+
+.icon-circle:hover{
+    transform:scale(1.1);
+}
+
+.youtube:hover{ background:#FF0000; }
+.tiktok:hover{ background:#000; box-shadow:0 0 10px #fff; }
+.facebook:hover{ background:#1877F2; }
+footer .end-footer {
+    position: absolute;
+    background-color: #111;
+    height: 6vh;
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.end-footer h5 {
+    left: 45%;
+    bottom: 2%;
+    color: #ffffff;
+    font-size: 15px;
+     font-family: "Fira Code", monospace;
+}
+.end-footer h5 span {
+    color: #8e7a0c;
+    font-family: 'Orbitron', sans-serif;
+    transition: 0.3s;
+}
+.end-footer h5 span:hover {
+    font-size: 18px;
+    color: #d6c24e;
+}
+/*END FOOTER*/
+/* ========================= */
+/* TABLET */
+/* ========================= */
+@media (max-width: 1024px){
+
+.container{
+    width:95%;
+}
+
+header .container nav ul{
+    gap:25px;
+}
+
+.hero .container h1{
+    font-size:50px;
+}
+
+.hero .container p{
+    font-size:20px;
+}
+
+.products{
+    height:auto;
+    padding-bottom:50px;
+}
+
+.container .pro-box{
+    width:100%;
+    height:auto;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+    padding:30px;
+    background:#fff;
+}
+
+.pro-one,
+.pro-two,
+.pro-three,
+.pro-four{
+    position:static;
+    width:45%;
+    height:auto;
+    padding:20px;
+}
+
+.about{
+    height:auto;
+    padding-bottom:50px;
+}
+
+.about .container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.about .container .text{
+    position:static;
+    max-width:100%;
+    width:100%;
+    height:auto;
+    margin-top:20px;
+}
+
+.about .container img{
+    position:static;
+    max-width:70%;
+    height:auto;
+    margin-top:25px;
+}
+
+footer h1,
+footer p,
+.socail{
+    position:static;
+}
+
+footer{
+    height:auto;
+    padding:40px 20px;
+}
+
+footer h1{
+    margin-bottom:20px;
+}
+
+footer p{
+    margin-bottom:25px;
+}
+
+.socail{
+    justify-content:center;
+    margin-bottom:30px;
+}
+}
+
+/* ========================= */
+/* MOBILE */
+/* ========================= */
+@media (max-width: 767px){
+
+.container{
+    width:100%;
+}
+
+header .container{
+    flex-direction:column;
+}
+
+.logo{
+    width:120px;
+}
+
+header .container nav ul{
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+header .container nav a{
+    font-size:15px;
+}
+
+.hero{
+    height:100vh;
+}
+
+.hero .container h1{
+    font-size:40px;
+    letter-spacing:5px;
+}
+
+.hero .container p{
+    font-size:17px;
+    width:90%;
+}
+
+.hero .container button{
+    width:190px;
+    padding:18px 20px;
+    font-size:16px;
+}
+
+.container .pro-box{
+    width:100%;
+    padding:15px;
+}
+
+.pro-one,
+.pro-two,
+.pro-three,
+.pro-four{
+    width:100%;
+}
+
+.pro-one img,
+.pro-two img,
+.pro-three img,
+.pro-four img{
+    width:100%;
+    max-width:260px;
+    height:auto;
+}
+
+.pro-one h3,
+.pro-two h3,
+.pro-three h3,
+.pro-four h3{
+    font-size:18px;
+}
+
+.about .about-heading{
+    text-align:center;
+}
+
+.about .container .text{
+    font-size:14px;
+    line-height:1.8;
+    max-width:100%;
+}
+
+.about .container img{
+    max-width:90%;
+}
+
+footer p{
+    font-size:15px;
+    letter-spacing:4px;
+}
+
+.end-footer h5{
+    font-size:11px;
+    text-align:center;
+    padding:0 10px;
+}
+    }
+
+</style>
+</head>
+<canvas id="fire-sparks" style="position:fixed;inset:0;pointer-events:none;z-index:9999;"></canvas>
+
+<body>
+    <div class="all">
+    <!--START HEADER-->
+<header id="home">
+    <div class="container">
+
+    <img src="https://i.ibb.co/PvqJCYfW/1780856357493-2.png" alt="Image" class="logo">
+    <nav>
+        <ul>
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#products">PRODUCTS</a></li>
+        <li><a href="#about">ABOUT US</a></li>
+       </ul>
+     </nav>
+    </div>
+</header>
+    <!--END HEADER-->
+    <!--START HERO-->
+    <section class="hero">
+        <div class="container">
+          <h1>FLING</h1>
+          <P>fling presents the most comfortable products for every one</P>
+
+          <button>
+            <a href="#products">SHOW PRODUCTS</a>
+          </button>
+        
+        </div>
+    </section>
+    </div>
+     <!--END HERO-->
+     <!--START PRODUCTS-->
+     <div class="products">
+        <div class="container">
+            <div class="text">
+            <h1 id="products">OUR PRODUCTS</h1>
+        <p>we present clothes for all ages !</p>
+            </div>
+            <div class="pro-box">
+               <div class="pro-one">
+                <img src="https://image.celine.com/729b9767887292c4/original/RV1562Z52-38NO_1_SPR26_M_V1.jpg?im=Resize=(1200)">
+                <h3>BLACH JACKET</h3>
+                <button>ORDER NOW</button>
+            </div> 
+            <div class="pro-two">
+                <img src="https://kiteclub.gr/wp-content/uploads/2025/04/mystic-profile-tee-l-900x900.webp">
+                <h3>WHITE T-SHIRT </h3>
+                <button>ORDER NOW</button>
+            </div>  
+            <div class="pro-three">
+                <img src="https://image.celine.com/2e38775450d8119f/original/2X75H0ZWR-38AW_1_SS25_P1_M_V3.jpg?im=Resize=(1200)">
+                <h3>BLACK T-SHIRT</h3>
+                <button>ORDER NOW</button>
+            </div> 
+            <div class="pro-four">
+                <img src="https://image.celine.com/44c239ec1d21afb/original/RV0UM0333-07MR_1_WIN25_W_V1.tif?im=Resize=(1200)">
+                <h3>COTTON JACKET </h3>
+                <button>ORDER NOW</button>
+            </div> 
+            </div>
+        </div>
+     </div>
+     <!--END PRODUCTS-->
+     <!--START ABOUT-->
+     <div class="about" id="about">
+        <div class="container">
+            <div class="about-heading">
+                <h1>ABOUT US</h1>
+                <p class="pr">WE ARE BRAND FLING  !</p>
+                <!--
+                <i class="fa-brands fa-d-and-d"></i>
+            -->
+            </div>
+            <div class="text">
+                 <p>
+                    Founded with a vision of strength and style, <span>FLING</span> is inspired by the spirit of the dragon — a symbol of power, ambition, and confidence. Our mission is to create premium clothing that helps individuals express their unique identity while embracing modern fashion.
+
+We believe that clothing is more than what you wear; it is a reflection of your character. That's why every <span>FLING</span> piece is designed with attention to detail, combining quality, comfort, and bold aesthetics.
+
+At <span>FLING</span>, we are committed to delivering timeless designs that empower confidence and inspire people to stand out, lead, and create their own path.
+                 </p>
+            </div>
+            <div class="img">
+<img src="https://i.ibb.co/NnyRbMNt/file-00000000348c7243b6adce9eb076accf.png" alt="Image">
+            </div>
+        </div>
+     </div>
+     <!--END ABOUT-->
+     <!--START FOOTER-->
+     <footer>
+        <h1>FLING</h1>
+        <P>STAY CONTACT</P>
+        <div class="socail">
+        <div class="icon-circle youtube">
+  <i class="fa-brands fa-youtube"></i>
+</div>
+
+<div class="icon-circle tiktok">
+  <i class="fa-brands fa-tiktok"></i>
+</div>
+
+<div class="icon-circle facebook">
+  <i class="fa-brands fa-facebook-f"></i>
+</div>
+</div>
+        <div class="end-footer">
+            <h5>FLING 2026 , THE WEBSITE MADE BY <span>MR / TG</span></h5>
+        </div>
+     </footer>
+     <!--END FOOTER-->
+</body>
+  </html>
